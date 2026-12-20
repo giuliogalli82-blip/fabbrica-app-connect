@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 20261220,
+ "version": 2026122000,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -246,7 +246,7 @@
    "asin": "B0GGMLZZB2",
    "category": "productivity",
    "description": {
-    "en": "Organize photos into folders, with camera and PDF tools."
+    "en": "Photo organizer with folder camera and PDF manager."
    },
    "icon": "it.snapfolders.app.png"
   },
