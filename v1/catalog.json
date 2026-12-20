@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122000,
+ "version": 2026122001,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -326,7 +326,7 @@
    "asin": "B0GX2Y8VFV",
    "category": "games",
    "description": {
-    "en": "Fair random teams in one tap."
+    "en": "Fair random teams and groups in one tap."
    },
    "icon": "com.snapfolders.teampickerone.png"
   },
