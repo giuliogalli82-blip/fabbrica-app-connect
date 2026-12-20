@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122001,
+ "version": 2026122002,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -316,9 +316,10 @@
    "asin": "B0GXGYNL9Q",
    "category": "productivity",
    "description": {
-    "en": "A simple, premium multi-counter."
+    "en": "Fast tally counter with multiple counters, goals and stats."
    },
-   "icon": "com.example.tap_counter_pro.png"
+   "icon": "com.example.tap_counter_pro.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.example.tap_counter_pro.png?v=2"
   },
   {
    "id": "com.snapfolders.teampickerone",
