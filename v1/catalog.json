@@ -1,0 +1,354 @@
+{
+ "schema": 1,
+ "version": 20261220,
+ "recommendations": {
+  "default": [],
+  "com.gamenightlabs.spinwheel": [
+   "com.snapfolders.bingocallerone",
+   "com.snapfolders.teampickerone",
+   "com.gamenightlabs.scorekeeper"
+  ]
+ },
+ "apps": [
+  {
+   "id": "com.aquabuddy.watertracker",
+   "name": "Aqua Buddy",
+   "asin": "B0H6Y8SQQ1",
+   "category": "relax_health",
+   "description": {
+    "en": "A friendly daily water tracker."
+   },
+   "icon": "com.aquabuddy.watertracker.png"
+  },
+  {
+   "id": "com.bigkitchentimer.app",
+   "name": "Big Kitchen Timer",
+   "asin": "B0H66C7SR8",
+   "category": "home_family",
+   "description": {
+    "en": "Big, clear timers for the kitchen."
+   },
+   "icon": "com.bigkitchentimer.app.png"
+  },
+  {
+   "id": "com.snapfolders.bingocallerone",
+   "name": "Bingo Caller ONE",
+   "asin": "B0HHWK998V",
+   "category": "games",
+   "description": {
+    "en": "Bingo and Tombola number caller."
+   },
+   "icon": "com.snapfolders.bingocallerone.png"
+  },
+  {
+   "id": "com.example.block_puzzle_master",
+   "name": "Block Puzzle",
+   "asin": "B0GX2XYP8S",
+   "category": "games",
+   "description": {
+    "en": "Crystal block puzzle brain game."
+   },
+   "icon": "com.example.block_puzzle_master.png"
+  },
+  {
+   "id": "com.snapfolders.comicshelf",
+   "name": "Comic Shelf",
+   "asin": "B0HS2G3Q8C",
+   "category": "tablet_tv",
+   "description": {
+    "en": "Offline CBZ and PDF comic reader."
+   },
+   "icon": "com.snapfolders.comicshelf.png"
+  },
+  {
+   "id": "com.snapfolders.cookleaf",
+   "name": "Cookleaf",
+   "asin": "B0HTKH8JHT",
+   "category": "home_family",
+   "description": {
+    "en": "Your personal cookbook."
+   },
+   "icon": "com.snapfolders.cookleaf.png"
+  },
+  {
+   "id": "com.brightdays.countdown",
+   "name": "Countdown",
+   "asin": "B0HLY6Q8XM",
+   "category": "home_family",
+   "description": {
+    "en": "Days until Christmas, birthdays and events."
+   },
+   "icon": "com.brightdays.countdown.png"
+  },
+  {
+   "id": "com.giuli.dailycountdown",
+   "name": "Daily Countdown",
+   "asin": "B0H7FTQ67X",
+   "category": "home_family",
+   "description": {
+    "en": "Count down to the days that matter."
+   },
+   "icon": "com.giuli.dailycountdown.png"
+  },
+  {
+   "id": "com.example.digital_photo_frame",
+   "name": "Digital Photo Frame",
+   "asin": "B0GSQZQDXP",
+   "category": "tablet_tv",
+   "description": {
+    "en": "Turn a phone or tablet into a photo frame."
+   },
+   "icon": "com.example.digital_photo_frame.png"
+  },
+  {
+   "id": "com.utilityforge.dinnerboard",
+   "name": "Dinner Board",
+   "asin": "B0HQ2TBW1T",
+   "category": "home_family",
+   "description": {
+    "en": "Weekly meal planner, recipes and shopping list."
+   },
+   "icon": "com.utilityforge.dinnerboard.png"
+  },
+  {
+   "id": "com.utilityforge.familyhomeboard",
+   "name": "Family Home Board",
+   "asin": "B0HM1XJJQV",
+   "category": "home_family",
+   "description": {
+    "en": "Family planner, tasks and shopping in one place."
+   },
+   "icon": "com.utilityforge.familyhomeboard.png"
+  },
+  {
+   "id": "com.fireclockplus.app",
+   "name": "Fire Clock Plus",
+   "asin": "B0GYL1JP5Z",
+   "category": "tablet_tv",
+   "description": {
+    "en": "A premium bedside and desk clock."
+   },
+   "icon": "com.fireclockplus.app.png"
+  },
+  {
+   "id": "com.example.kidstream_safe",
+   "name": "KidStream",
+   "asin": "B0CZY4M3RZ",
+   "category": "home_family",
+   "description": {
+    "en": "A parent-approved video player for kids."
+   },
+   "icon": "com.example.kidstream_safe.png"
+  },
+  {
+   "id": "com.example.focus_mode_app",
+   "name": "Lockout",
+   "asin": "B0GQWZVS7S",
+   "category": "productivity",
+   "description": {
+    "en": "App blocker, focus timer and screen time limits."
+   },
+   "icon": "com.example.focus_mode_app.png"
+  },
+  {
+   "id": "com.snapfolders.mahjongcalm",
+   "name": "Mahjong Calm",
+   "asin": "B0HSJM6BSM",
+   "category": "games",
+   "description": {
+    "en": "Relaxing Mahjong Solitaire with large tiles."
+   },
+   "icon": "com.snapfolders.mahjongcalm.png"
+  },
+  {
+   "id": "com.giuli.marketpulselive",
+   "name": "Market Pulse Live",
+   "asin": "B0HCLJ4PQ6",
+   "category": "tablet_tv",
+   "description": {
+    "en": "A calm, live market dashboard."
+   },
+   "icon": "com.giuli.marketpulselive.png"
+  },
+  {
+   "id": "com.example.notes_minimal",
+   "name": "Notes Minimal",
+   "asin": "B0GH34GB7K",
+   "category": "productivity",
+   "description": {
+    "en": "Notes, checklists and reminders."
+   },
+   "icon": "com.example.notes_minimal.png"
+  },
+  {
+   "id": "com.example.relax_fireplace",
+   "name": "Relax Fireplace",
+   "asin": "B0F5QST2TL",
+   "category": "relax_health",
+   "description": {
+    "en": "A cozy fireplace with sound and sleep timer."
+   },
+   "icon": "com.example.relax_fireplace.png"
+  },
+  {
+   "id": "com.gamenightlabs.scorekeeper",
+   "name": "Scorekeeper",
+   "asin": "B0HLXWJMBM",
+   "category": "games",
+   "description": {
+    "en": "Score counter for board and card game nights."
+   },
+   "icon": "com.gamenightlabs.scorekeeper.png"
+  },
+  {
+   "id": "com.utilityforge.simplepdfnotes",
+   "name": "Simple PDF Notes",
+   "asin": "B0HQWZH95G",
+   "category": "productivity",
+   "description": {
+    "en": "Offline PDF reader with notes and highlights."
+   },
+   "icon": "com.utilityforge.simplepdfnotes.png"
+  },
+  {
+   "id": "com.utilityforge.simplewriter",
+   "name": "Simple Writer",
+   "asin": "B0HQ8RDB2T",
+   "category": "productivity",
+   "description": {
+    "en": "Offline notes and documents, simply."
+   },
+   "icon": "com.utilityforge.simplewriter.png"
+  },
+  {
+   "id": "com.example.sleep_sounds_app",
+   "name": "Sleep Sounds",
+   "asin": "B0GTMT723X",
+   "category": "relax_health",
+   "description": {
+    "en": "Rain and nature sounds with sleep timer."
+   },
+   "icon": "com.example.sleep_sounds_app.png"
+  },
+  {
+   "id": "com.example.smart_scan",
+   "name": "SmartScan",
+   "asin": "B0GS2GKHZS",
+   "category": "productivity",
+   "description": {
+    "en": "Scan documents, QR codes and barcodes."
+   },
+   "icon": "com.example.smart_scan.png"
+  },
+  {
+   "id": "it.snapfolders.app",
+   "name": "SnapFolders",
+   "asin": "B0GGMLZZB2",
+   "category": "productivity",
+   "description": {
+    "en": "Organize photos into folders, with camera and PDF tools."
+   },
+   "icon": "it.snapfolders.app.png"
+  },
+  {
+   "id": "com.snapfolders.solitaireone",
+   "name": "Solitaire ONE",
+   "asin": "B0HPH6FWRB",
+   "category": "games",
+   "description": {
+    "en": "Classic Solitaire, beautifully simple."
+   },
+   "icon": "com.snapfolders.solitaireone.png"
+  },
+  {
+   "id": "com.snapfolders.spidersolitaire",
+   "name": "Spider Solitaire ONE",
+   "asin": "B0GX2V4XDZ",
+   "category": "games",
+   "description": {
+    "en": "Classic Spider Solitaire, beautifully simple."
+   },
+   "icon": "com.snapfolders.spidersolitaire.png"
+  },
+  {
+   "id": "com.gamenightlabs.spinwheel",
+   "name": "Spin the Wheel",
+   "asin": "B0HLXZHVG6",
+   "category": "games",
+   "description": {
+    "en": "Random picker and decision maker wheel."
+   },
+   "icon": "com.gamenightlabs.spinwheel.png"
+  },
+  {
+   "id": "com.example.sticky_notes_widget",
+   "name": "Sticky Notes Widget",
+   "asin": "B0H4BWQP5N",
+   "category": "productivity",
+   "description": {
+    "en": "Colorful sticky notes right on your home screen."
+   },
+   "icon": "com.example.sticky_notes_widget.png"
+  },
+  {
+   "id": "com.storagesimple.app",
+   "name": "Storage Simple",
+   "asin": "B0HNM37T7F",
+   "category": "productivity",
+   "description": {
+    "en": "Private, local-first storage cleanup."
+   },
+   "icon": "com.storagesimple.app.png"
+  },
+  {
+   "id": "com.snapfolders.sudokuone",
+   "name": "Sudoku ONE",
+   "asin": "B0HTK7QFV8",
+   "category": "games",
+   "description": {
+    "en": "Classic Sudoku brain puzzle."
+   },
+   "icon": "com.snapfolders.sudokuone.png"
+  },
+  {
+   "id": "com.example.tap_counter_pro",
+   "name": "Tap Counter",
+   "asin": "B0GXGYNL9Q",
+   "category": "productivity",
+   "description": {
+    "en": "A simple, premium multi-counter."
+   },
+   "icon": "com.example.tap_counter_pro.png"
+  },
+  {
+   "id": "com.snapfolders.teampickerone",
+   "name": "Team Picker ONE",
+   "asin": "B0GX2Y8VFV",
+   "category": "games",
+   "description": {
+    "en": "Fair random teams in one tap."
+   },
+   "icon": "com.snapfolders.teampickerone.png"
+  },
+  {
+   "id": "com.gamenightlabs.smarttvremote",
+   "name": "TV Remote",
+   "asin": "B0HRCJ6WRJ",
+   "category": "tablet_tv",
+   "description": {
+    "en": "A Wi-Fi remote for your smart TV."
+   },
+   "icon": "com.gamenightlabs.smarttvremote.png"
+  },
+  {
+   "id": "com.snapfolders.wordsearchone",
+   "name": "Word Search ONE",
+   "asin": "B0HSPCQ3LZ",
+   "category": "games",
+   "description": {
+    "en": "Beautiful words, peaceful moments."
+   },
+   "icon": "com.snapfolders.wordsearchone.png"
+  }
+ ]
+}
