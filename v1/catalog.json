@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122002,
+ "version": 2026122200,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -129,6 +129,17 @@
     "en": "A premium bedside and desk clock."
    },
    "icon": "com.fireclockplus.app.png"
+  },
+  {
+   "id": "com.snapfolders.habittracker",
+   "name": "Habit Tracker Routine Board",
+   "asin": "B0HV29XB11",
+   "category": "productivity",
+   "description": {
+    "en": "Offline habit board with streaks, calendar and progress."
+   },
+   "icon": "com.snapfolders.habittracker.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.habittracker.png?v=1"
   },
   {
    "id": "com.example.kidstream_safe",
