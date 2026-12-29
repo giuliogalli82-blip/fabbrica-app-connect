@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122902,
+ "version": 2026122903,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -19,6 +19,17 @@
     "en": "A friendly daily water tracker."
    },
    "icon": "com.aquabuddy.watertracker.png"
+  },
+  {
+   "id": "com.bibledailypages.app",
+   "name": "Bible Daily Pages",
+   "asin": "B0HXVT6B1H",
+   "category": "relax_health",
+   "description": {
+    "en": "A quiet, offline Bible for daily reading."
+   },
+   "icon": "com.bibledailypages.app.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.bibledailypages.app.png?v=1"
   },
   {
    "id": "com.bigkitchentimer.app",
@@ -233,6 +244,17 @@
     "en": "A cozy fireplace with sound and sleep timer."
    },
    "icon": "com.example.relax_fireplace.png"
+  },
+  {
+   "id": "com.snapfolders.retrobrickarcade",
+   "name": "Retro Brick Arcade",
+   "asin": "B0HXSLLZLV",
+   "category": "games",
+   "description": {
+    "en": "Original 80s and 90s style brick breaking arcade."
+   },
+   "icon": "com.snapfolders.retrobrickarcade.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.retrobrickarcade.png?v=1"
   },
   {
    "id": "com.gamenightlabs.scorekeeper",
