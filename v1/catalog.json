@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122901,
+ "version": 2026122902,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -89,6 +89,17 @@
     "en": "Count down to the days that matter."
    },
    "icon": "com.giuli.dailycountdown.png"
+  },
+  {
+   "id": "com.snapfolders.diceroller3d",
+   "name": "Dice Roller 3D",
+   "asin": "B0HTKDSHT5",
+   "category": "games",
+   "description": {
+    "en": "Realistic 3D dice for your game nights."
+   },
+   "icon": "com.snapfolders.diceroller3d.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.diceroller3d.png?v=1"
   },
   {
    "id": "com.example.digital_photo_frame",
@@ -201,6 +212,17 @@
     "en": "Notes, checklists and reminders."
    },
    "icon": "com.example.notes_minimal.png"
+  },
+  {
+   "id": "com.photodropone.app",
+   "name": "PhotoDrop ONE",
+   "asin": "B0HXJ4ZD43",
+   "category": "productivity",
+   "description": {
+    "en": "Send photos, videos and documents over local Wi-Fi."
+   },
+   "icon": "com.photodropone.app.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.photodropone.app.png?v=1"
   },
   {
    "id": "com.example.relax_fireplace",
@@ -373,6 +395,17 @@
    },
    "icon": "com.snapfolders.whiteboardone.png",
    "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.whiteboardone.png?v=1"
+  },
+  {
+   "id": "com.wordquestone.app",
+   "name": "Word Quest ONE",
+   "asin": "B0HTK5P4NS",
+   "category": "games",
+   "description": {
+    "en": "An original word deduction journey."
+   },
+   "icon": "com.wordquestone.app.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.wordquestone.app.png?v=1"
   },
   {
    "id": "com.snapfolders.wordsearchone",
