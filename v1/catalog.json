@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122200,
+ "version": 2026122900,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -119,6 +119,16 @@
     "en": "Family planner, tasks and shopping in one place."
    },
    "icon": "com.utilityforge.familyhomeboard.png"
+  },
+  {
+   "id": "com.filemanagerone.app",
+   "name": "File Manager ONE",
+   "asin": "B0HXKNRY57",
+   "category": "productivity",
+   "description": {
+    "en": "Simple, private file manager and explorer."
+   },
+   "icon": "com.filemanagerone.app.png"
   },
   {
    "id": "com.fireclockplus.app",
@@ -351,6 +361,16 @@
     "en": "A Wi-Fi remote for your smart TV."
    },
    "icon": "com.gamenightlabs.smarttvremote.png"
+  },
+  {
+   "id": "com.snapfolders.whiteboardone",
+   "name": "Whiteboard ONE",
+   "asin": "B0HXGD7GGJ",
+   "category": "productivity",
+   "description": {
+    "en": "Digital whiteboard to draw, write and teach."
+   },
+   "icon": "com.snapfolders.whiteboardone.png"
   },
   {
    "id": "com.snapfolders.wordsearchone",
