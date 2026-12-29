@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122900,
+ "version": 2026122901,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -128,7 +128,8 @@
    "description": {
     "en": "Simple, private file manager and explorer."
    },
-   "icon": "com.filemanagerone.app.png"
+   "icon": "com.filemanagerone.app.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.filemanagerone.app.png?v=1"
   },
   {
    "id": "com.fireclockplus.app",
@@ -370,7 +371,8 @@
    "description": {
     "en": "Digital whiteboard to draw, write and teach."
    },
-   "icon": "com.snapfolders.whiteboardone.png"
+   "icon": "com.snapfolders.whiteboardone.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.whiteboardone.png?v=1"
   },
   {
    "id": "com.snapfolders.wordsearchone",
