@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2026122903,
+ "version": 2027010101,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -175,6 +175,17 @@
    "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.habittracker.png?v=1"
   },
   {
+   "id": "com.hiddenobjectscozyworlds.app",
+   "name": "Hidden Objects Cozy Worlds",
+   "asin": "B0HY93TQSY",
+   "category": "games",
+   "description": {
+    "en": "Cozy hidden object game with 40 scenes to explore."
+   },
+   "icon": "com.hiddenobjectscozyworlds.app.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.hiddenobjectscozyworlds.app.png?v=1"
+  },
+  {
    "id": "com.example.kidstream_safe",
    "name": "KidStream",
    "asin": "B0CZY4M3RZ",
@@ -305,6 +316,17 @@
     "en": "Scan documents, QR codes and barcodes."
    },
    "icon": "com.example.smart_scan.png"
+  },
+  {
+   "id": "com.snakearcadedeluxe.app",
+   "name": "Snake Arcade Deluxe",
+   "asin": "B0HY778N69",
+   "category": "games",
+   "description": {
+    "en": "Original premium arcade snake game with adventure levels."
+   },
+   "icon": "com.snakearcadedeluxe.app.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snakearcadedeluxe.app.png?v=1"
   },
   {
    "id": "it.snapfolders.app",
