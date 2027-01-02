@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 2027010101,
+ "version": 2027010200,
  "recommendations": {
   "default": [],
   "com.gamenightlabs.spinwheel": [
@@ -266,6 +266,17 @@
    },
    "icon": "com.snapfolders.retrobrickarcade.png",
    "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.retrobrickarcade.png?v=1"
+  },
+  {
+   "id": "com.snapfolders.rikoadventure",
+   "name": "Riko's Adventure The Lost Light",
+   "asin": "B0HYD4684N",
+   "category": "games",
+   "description": {
+    "en": "An original 2.5D platform adventure."
+   },
+   "icon": "com.snapfolders.rikoadventure.png",
+   "iconUrl": "https://giuliogalli82-blip.github.io/fabbrica-app-connect/v1/icons/com.snapfolders.rikoadventure.png?v=1"
   },
   {
    "id": "com.gamenightlabs.scorekeeper",
